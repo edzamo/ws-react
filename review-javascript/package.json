@@ -1,0 +1,14 @@
+{
+  "name": "es6-javascript-practice",
+  "version": "1.0.0",
+  "description": "Exercises and examples for practicing modern JavaScript (ES6+).",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["es6", "javascript", "practice"],
+  "author": "",
+  "license": "ISC"
+}
