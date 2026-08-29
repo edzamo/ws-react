@@ -35,6 +35,12 @@ const styles: { innerDivStyle: CSSProperties } = {
   }
 }
 
+//store jsx elements in variables
+const welcomeMessage = <h1>Welcome to the First App!</h1>;
+const welcomeMessage2 = <h1 style={{ color: 'blue' }}>Welcome to the First App!</h1>;
+
+
+
 export default function Home() {
   return (
     <div style={{ backgroundColor: 'lightblue', padding: '30px' }}>
@@ -43,7 +49,10 @@ export default function Home() {
 
       <div style={styles.innerDivStyle}>
         Welcome to the First App!
+        {welcomeMessage}
+        {welcomeMessage2}
       </div>
+
 
 
     </div>
